@@ -1,0 +1,29 @@
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# Development scripts
+check_publish.sh
+
+# Documentation (internal)
+PUBLISH.md
+READY_TO_PUBLISH.md
+INTERNATIONALIZATION.md
+
+# Examples with sensitive data
+example/main.dart
+example/temporary_credential_example.dart
+
+# Test coverage
+coverage/
+
+# Build artifacts
+*.log
